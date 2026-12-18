@@ -4,7 +4,7 @@
 # for the target platform, so a multi-arch build needs no emulation.
 # The Go release is the toolchain line of go.mod, pinned by digest. Dependabot
 # moves the tag and the digest together.
-FROM --platform=$BUILDPLATFORM golang:1.27.3@sha256:2920bb124f1a2e12a1d39f0cab756ae0068441ee1da7655dec7f5e374944095b AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS build
 
 WORKDIR /src
 
